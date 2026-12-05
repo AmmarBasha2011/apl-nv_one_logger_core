@@ -1,0 +1,20 @@
+{
+  "name": "nv_one_logger_core",
+  "package": "nv-one-logger-core",
+  "version": "1.0.0",
+  "title": "مكتبة nv_one_logger_core — مكتبة nv_one_logger للغة APL للغة APL",
+  "description": "مكتبة nv_one_logger للغة APL. كلمات عربية للغة APL تلف حزمة nv_one_logger.",
+  "entry": "nv_one_logger_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nv-one-logger-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nv_one_logger_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nv_one_logger_core"
+}
